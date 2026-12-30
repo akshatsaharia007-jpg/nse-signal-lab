@@ -1,0 +1,5 @@
+horizon,beats_all_screen,beats_all_reserved,clears_uncertainty,clears_cost_check,coverage_check,reserved_net34_pct,reserved_net50_pct,status
+30m,False,False,False,False,True,-0.3365941530011669,-0.4965941530011668,REJECT • historical prediction check
+60m,False,False,False,False,True,-0.331908627014745,-0.49190862701474497,REJECT • historical prediction check
+120m,False,False,False,False,True,-0.320276400589632,-0.480276400589632,REJECT • historical prediction check
+Next session,False,False,False,False,True,-0.308683007692229,-0.46868300769222904,REJECT • historical prediction check

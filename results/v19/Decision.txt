@@ -1,0 +1,9 @@
+V19.0 | Frozen research ID 0c35bff69fbd993d
+Historical criteria not met. No live approval. Forward evidence pending.
+Chosen policy: Fixed2. No positive validation mean. Fixed control only.
+Only this rule is evaluated for the primary decision. Never switch using the two-year results.
+0 incomplete selected outcomes were logged and excluded from arithmetic, with no replacements.
+Compare rules on matched signals. Net deducts 34 bps. Stress deducts 50 bps in total.
+The mean and paired changes use 5,000 circular five-active-date block resamples.
+These are historical per-position estimates on previously studied dates. Prices, spread and fills are unverified.
+Read the protocol before starting a prospective paper log.

@@ -1,0 +1,7 @@
+test,passed
+mean at least 0.15%,False
+profit factor at least 1.2,False
+500 completed positions,False
+six of eight positive,False
+positive net at 50 bps,False
+positive last period,False

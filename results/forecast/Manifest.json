@@ -1,0 +1,36 @@
+{
+  "version": "F1",
+  "end_exclusive": "2026-12-30",
+  "fit_end_exclusive": "2024-12-30",
+  "reserved_start": "2025-12-30",
+  "stocks": 100,
+  "calendar_dates_including_warmup": 1028,
+  "delay_minutes": 10,
+  "costs_percent": [
+    0.34,
+    0.5
+  ],
+  "features": [
+    "last5",
+    "last15",
+    "session_move",
+    "since_previous",
+    "overnight_gap",
+    "prior_5_sessions",
+    "range_pct",
+    "location",
+    "volume_ratio",
+    "clock",
+    "nifty_move",
+    "vs_nifty"
+  ],
+  "seed": 903,
+  "nifty": "NSE_INDEX|Nifty 50",
+  "fresh_forward_observations": 0,
+  "mapping_id": "85867015974b90be4237c99f7e5836cafd4fea71c01861c93debf4408832347c",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "pyarrow": "23.0.1",
+  "sklearn": "1.6.1"
+}
